@@ -1,6 +1,6 @@
 # Urdr for Windows
 
-A Rust port of the Mac app (`app/`): six-stem mixer with waveforms, chord lane, speed and pitch, A-B loop, the Songsterr-style tab with hand editing, and a plucked-string synth guitar. It reads and writes the same song folders as the Mac app, so a folder copied from `~/Library/Application Support/Urdr/Songs/` into `%APPDATA%\Urdr\Songs\` opens and works as is.
+A Rust port of the Mac app (`app/`) with a six-stem mixer, waveforms, a chord lane, speed and pitch controls, A-B looping, editable tab and a plucked-string guitar synth. It reads and writes the same song folders as the Mac app. Copy a complete song folder from `Urdr/Songs/` in the Mac’s Application Support directory to Windows and open it with `Shift+O`.
 
 Built with egui (eframe, OpenGL), cpal (WASAPI output), hound (WAV) and signalsmith-stretch (speed and pitch).
 

@@ -30,7 +30,7 @@ A native SwiftUI window on macOS, used at normal desk distance. The stem mixer o
 Name: Urdr. The user asked to take inspiration from Moises' design and layout.
 
 ## Evidence on Hand
-No real songs on the machine. Demo content is GuitarSet (CC BY 4.0) solo recordings under `/tmp/urdr/guitarset`; one is loaded as `jazz-solo` in the app library. Do not fabricate song titles, artists or artwork.
+The demo uses GuitarSet (CC BY 4.0) solo recordings. One is loaded as `jazz-solo` in the app library. Do not fabricate song titles, artists or artwork.
 
 ## Product Principles
 - The stems are the instrument: isolating and rebalancing parts must be immediate and obvious.
